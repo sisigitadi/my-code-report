@@ -55,7 +55,7 @@ Jarak antara sapa.py dan kalkulator.py: 8.25
 | File | Isi |
 | --- | --- |
 | `my_code_report.py` | Program utama: class `LaporanFile`, `PemindaiKode`, `Laporan`, dan `MyCodeReport` |
-| `test_my_code_report.py` | Unit test (16 test) |
+| `test_my_code_report.py` | Unit test (17 test) |
 | `hello.c` | Program C terpisah, mencetak `Hello from C!` |
 | `test_thread.py` | Simulasi dua thread sederhana |
 | `contoh/` | Folder contoh berisi file `.py` untuk dicoba, termasuk satu file >150 baris |
@@ -94,7 +94,7 @@ di fungsi-fungsi lepas:
    *(Database — konsep persistensi data)*
 6. **Git + unit test** — proyek ini adalah repository Git
    (https://github.com/sisigitadi/my-code-report) dan berisi
-   `test_my_code_report.py` dengan 16 test. *(Software Engineering Basics)*
+   `test_my_code_report.py` dengan 17 test. *(Software Engineering Basics)*
 7. **Logika peringatan** — file dengan lebih dari 150 baris mencetak
    `PERINGATAN: File terlalu besar!`, dan file 101–150 baris berstatus
    `Perlu perhatian`. *(Mathematics for Computer Science)*
